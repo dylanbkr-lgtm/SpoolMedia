@@ -1,0 +1,40 @@
+# Script templates for different video formats
+
+# === LISTICLE FORMAT (Fact Frenzy, Mind Blown) ===
+listicle:
+  structure:
+    - hook: "A strong opening hook that grabs attention in 5-10 seconds"
+    - intro: "Brief context — what is this list about and why should they care?"
+    - items:
+        count: 5
+        each:
+          - number: "#1, #2, etc."
+          - claim: "The fact/statistic"
+          - explanation: "Brief explanation with context"
+          - source: "Optional: source attribution"
+    - outro: "Wrap-up with a call to action (like, subscribe, comment which was your favorite)"
+
+# === STORYTELLING FORMAT (Deep Dive) ===
+storytelling:
+  structure:
+    - hook: "Mysterious or provocative opening hook"
+    - setup: "Establish the scene, characters, and stakes"
+    - rising_action: "Build tension with key revelations or facts"
+    - climax: "The biggest reveal or turning point"
+    - falling_action: "Implications and consequences"
+    - resolution: "Wrap up with key takeaway and CTA"
+
+# === COUNTDOWN FORMAT (Mind Blown) ===
+countdown:
+  structure:
+    - hook: "Hook that teases the countdown"
+    - intro: "What kind of list is this?"
+    - items:
+        count: 10
+        each:
+          - position: "Number 10 through 1 (countdown style)"
+          - teaser: "Brief teaser before reveal"
+          - reveal: "The main fact/thing"
+          - explanation: "Why it's surprising or important"
+    - finale: "Number 1 reveal with extra emphasis"
+    - outro: "CTA and engagement prompt"

@@ -1,0 +1,44 @@
+{
+  "channels": [
+    {
+      "id": "channel-factfrenzy",
+      "name": "Fact Frenzy",
+      "niche": "educational-facts",
+      "format": "listicle",
+      "tone": "curious_surprising",
+      "voice_id": "default",
+      "target_duration_sec": 480,
+      "posting_schedule": ["monday", "wednesday", "friday"]
+    },
+    {
+      "id": "channel-deepdive",
+      "name": "Deep Dive",
+      "niche": "commentary-analysis",
+      "format": "storytelling",
+      "tone": "analytical_balanced",
+      "voice_id": "default",
+      "target_duration_sec": 600,
+      "posting_schedule": ["tuesday", "thursday"]
+    },
+    {
+      "id": "channel-mindblown",
+      "name": "Mind Blown",
+      "niche": "science-mindblown",
+      "format": "countdown",
+      "tone": "excited_energetic",
+      "voice_id": "default",
+      "target_duration_sec": 360,
+      "posting_schedule": ["monday", "thursday", "saturday"]
+    },
+    {
+      "id": "channel-unseen",
+      "name": "The Unseen",
+      "niche": "hidden-systems-engineering",
+      "format": "storytelling",
+      "tone": "curious_surprising",
+      "voice_id": "default",
+      "target_duration_sec": 420,
+      "posting_schedule": ["tuesday", "thursday", "saturday"]
+    }
+  ]
+}

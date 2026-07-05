@@ -1,0 +1,42 @@
+{
+  "channel_id": "channel-unseen",
+  "channel_name": "The Unseen",
+  "topic": "How WiFi actually works \u2014 the invisible waves connecting everything",
+  "format": "storytelling",
+  "tone": "curious_surprising",
+  "generated_at": "2026-07-05T21:18:48.314884Z",
+  "generator": "offline-template-engine",
+  "metadata": {
+    "target_duration_sec": 420,
+    "estimated_word_count": 76,
+    "estimated_duration_sec": 65
+  },
+  "segments": [
+    {
+      "type": "hook",
+      "content": "This one fact will change how you see the world forever.",
+      "duration_sec": 8,
+      "visual_style": "bold_text_animation"
+    },
+    {
+      "type": "intro",
+      "content": "The world is full of surprises, and today we're uncovering some of the most mind-bending ones.",
+      "duration_sec": 12,
+      "visual_style": "b_roll_with_voiceover"
+    },
+    {
+      "type": "item",
+      "position": "Part 1",
+      "content": "Part 1: [AI-generated claim about How WiFi actually works \u2014 the invisible waves connecting everything \u2014 item 1]. [Explanation of why this matters and its context within How WiFi actually works \u2014 the invisible waves connecting everything]",
+      "source": "[Source attribution \u2014 requires verification]",
+      "duration_sec": 35,
+      "visual_style": "image_with_voiceover"
+    },
+    {
+      "type": "outro",
+      "content": "Don't forget to turn on notifications so you never miss an upload!",
+      "duration_sec": 10,
+      "visual_style": "cta_endcard"
+    }
+  ]
+}

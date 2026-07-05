@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Generated / ephemeral files
+output/
+logs/
+data/
+
+# Environment / secrets
+.env
+.env.local
+*.key
+*.pem
+credentials*.json
+service-account*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

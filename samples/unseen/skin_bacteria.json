@@ -1,0 +1,42 @@
+{
+  "channel_id": "channel-unseen",
+  "channel_name": "The Unseen",
+  "topic": "The bacteria living on your skin right now",
+  "format": "storytelling",
+  "tone": "curious_surprising",
+  "generated_at": "2026-07-05T21:18:56.022890Z",
+  "generator": "offline-template-engine",
+  "metadata": {
+    "target_duration_sec": 420,
+    "estimated_word_count": 71,
+    "estimated_duration_sec": 65
+  },
+  "segments": [
+    {
+      "type": "hook",
+      "content": "Here's something they don't teach you in school...",
+      "duration_sec": 8,
+      "visual_style": "bold_text_animation"
+    },
+    {
+      "type": "intro",
+      "content": "Think you know everything? Think again. Here are some facts that will make you question reality.",
+      "duration_sec": 12,
+      "visual_style": "b_roll_with_voiceover"
+    },
+    {
+      "type": "item",
+      "position": "Part 1",
+      "content": "Part 1: [AI-generated claim about The bacteria living on your skin right now \u2014 item 1]. [Explanation of why this matters and its context within The bacteria living on your skin right now]",
+      "source": "[Source attribution \u2014 requires verification]",
+      "duration_sec": 35,
+      "visual_style": "image_with_voiceover"
+    },
+    {
+      "type": "outro",
+      "content": "Thanks for watching! Share this video with a friend who needs to know this.",
+      "duration_sec": 10,
+      "visual_style": "cta_endcard"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+# Scenes that can be used for any video format
+# Each scene type describes the visual + audio needed
+common_scenes:
+  - type: "opener_bumper"
+    description: "Animated channel intro (3-5 seconds)"
+    visual: "Channel logo animation with sound effect"
+    audio: "Brand music sting"
+
+  - type: "hook_card"
+    description: "Text overlay showing the hook/headline"
+    visual: "Bold text on animated background with subtle motion"
+    audio: "Background music fade in"
+
+  - type: "b_roll_footage"
+    description: "Generic footage related to topic"
+    visual: "Stock footage, screen recordings, or AI-generated images"
+    audio: "Narrator voiceover + background music"
+
+  - type: "fact_card"
+    description: "Key statistic or fact displayed on screen"
+    visual: "Bold number or text with icon on gradient background"
+    audio: "Narrator emphasizing the fact"
+
+  - type: "transition"
+    description: "Between items or sections"
+    visual: "Quick motion graphics transition"
+    audio: "Whoosh or transition sound effect"
+
+  - type: "cta_endcard"
+    description: "End screen with CTA"
+    visual: "Subscribe button, related videos, channel logo"
+    audio: "Outro music fade + 'Thanks for watching'"

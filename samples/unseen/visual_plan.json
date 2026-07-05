@@ -1,0 +1,125 @@
+{
+  "video_id": "unseen",
+  "channel_id": "channel-unseen",
+  "topic": "How WiFi actually works \u2014 the invisible waves connecting everything",
+  "total_scenes": 4,
+  "estimated_total_duration_sec": 65,
+  "generated_at": "2026-07-05T21:19:10.468431Z",
+  "generator": "visual_planner_v1",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "segment_type": "hook",
+      "segment_position": "",
+      "duration_sec": 8,
+      "visual_style": "bold_text_animation",
+      "visual_description": "Bold text on animated background with subtle parallax motion",
+      "primary_type": "motion_graphics",
+      "background_type": "abstract_gradient",
+      "text_overlay": true,
+      "caption": "This one fact will change how you see the world forever.",
+      "narration_text": "This one fact will change how you see the world forever.",
+      "ai_image_prompt": null,
+      "stock_footage_query": "wireless signal waves technology abstract",
+      "motion_graphics": {
+        "type": "ken_burns_text",
+        "font_scale": 0.7,
+        "animation": "fade_in_hold",
+        "background_motion": "slow_zoom_in"
+      },
+      "tools_needed": [
+        "ffmpeg",
+        "pillow"
+      ]
+    },
+    {
+      "scene_number": 2,
+      "segment_type": "intro",
+      "segment_position": "",
+      "duration_sec": 12,
+      "visual_style": "b_roll_with_voiceover",
+      "visual_description": "Contextual footage playing behind narration",
+      "primary_type": "stock_footage",
+      "background_type": "video",
+      "text_overlay": false,
+      "caption": null,
+      "narration_text": "The world is full of surprises, and today we're uncovering some of the most mind-bending ones.",
+      "ai_image_prompt": null,
+      "stock_footage_query": "wireless signal waves technology abstract",
+      "motion_graphics": {
+        "type": "subtle_slowmo",
+        "color_grading": "warm_and_inviting"
+      },
+      "tools_needed": [
+        "ffmpeg"
+      ]
+    },
+    {
+      "scene_number": 3,
+      "segment_type": "item",
+      "segment_position": "Part 1",
+      "duration_sec": 35,
+      "visual_style": "image_with_voiceover",
+      "visual_description": "Still image or generated visual with narration overlay",
+      "primary_type": "ai_image_or_stock",
+      "background_type": "image",
+      "text_overlay": false,
+      "caption": null,
+      "narration_text": "Part 1: [AI-generated claim about How WiFi actually works \u2014 the invisible waves connecting everything \u2014 item 1]. [Explanation of why this matters and its context within How WiFi actually works \u2014 the invisible waves connecting everything]",
+      "ai_image_prompt": "Visualization of invisible WiFi radio waves filling a room, blue glowing waves on dark background, digital art",
+      "stock_footage_query": "wireless signal waves technology abstract",
+      "motion_graphics": {
+        "type": "ken_burns_image",
+        "zoom": "slow_zoom_in_5percent",
+        "crossfade_duration": 0.5
+      },
+      "tools_needed": [
+        "pillow",
+        "ffmpeg"
+      ]
+    },
+    {
+      "scene_number": 4,
+      "segment_type": "outro",
+      "segment_position": "",
+      "duration_sec": 10,
+      "visual_style": "cta_endcard",
+      "visual_description": "End screen with subscribe button, related videos, channel logo",
+      "primary_type": "motion_graphics",
+      "background_type": "solid_dark",
+      "text_overlay": true,
+      "caption": "Subscribe for more",
+      "narration_text": "Don't forget to turn on notifications so you never miss an upload!",
+      "ai_image_prompt": null,
+      "stock_footage_query": "wireless signal waves technology abstract",
+      "motion_graphics": {
+        "type": "endcard_template",
+        "elements": [
+          "subscribe_button",
+          "channel_logo",
+          "related_videos",
+          "like_animation"
+        ]
+      },
+      "tools_needed": [
+        "pillow",
+        "ffmpeg"
+      ]
+    }
+  ],
+  "summary": {
+    "total_scenes": 4,
+    "by_segment_type": {
+      "hook": 1,
+      "intro": 1,
+      "item": 1,
+      "outro": 1
+    },
+    "by_visual_type": {
+      "motion_graphics": 2,
+      "stock_footage": 1,
+      "ai_image_or_stock": 1
+    },
+    "estimated_total_duration_sec": 65
+  }
+}

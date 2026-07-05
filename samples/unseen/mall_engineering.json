@@ -1,0 +1,42 @@
+{
+  "channel_id": "channel-unseen",
+  "channel_name": "The Unseen",
+  "topic": "The secret engineering in a shopping mall",
+  "format": "storytelling",
+  "tone": "curious_surprising",
+  "generated_at": "2026-07-05T21:18:56.553029Z",
+  "generator": "offline-template-engine",
+  "metadata": {
+    "target_duration_sec": 420,
+    "estimated_word_count": 75,
+    "estimated_duration_sec": 65
+  },
+  "segments": [
+    {
+      "type": "hook",
+      "content": "This one fact will change how you see the world forever.",
+      "duration_sec": 8,
+      "visual_style": "bold_text_animation"
+    },
+    {
+      "type": "intro",
+      "content": "You won't believe what we're about to tell you. Buckle up, because these facts will blow your mind.",
+      "duration_sec": 12,
+      "visual_style": "b_roll_with_voiceover"
+    },
+    {
+      "type": "item",
+      "position": "Part 1",
+      "content": "Part 1: [AI-generated claim about The secret engineering in a shopping mall \u2014 item 1]. [Explanation of why this matters and its context within The secret engineering in a shopping mall]",
+      "source": "[Source attribution \u2014 requires verification]",
+      "duration_sec": 35,
+      "visual_style": "image_with_voiceover"
+    },
+    {
+      "type": "outro",
+      "content": "Which of these facts surprised you the most? Let us know in the comments below!",
+      "duration_sec": 10,
+      "visual_style": "cta_endcard"
+    }
+  ]
+}
